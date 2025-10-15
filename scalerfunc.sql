@@ -1,0 +1,10 @@
+select ucase('trapti') from dual;
+select lcase('Trapti') from dual;
+select length('trapti') from dual;
+select round(2.49405,2) from dual;
+select now() from dual;
+select substring('trapti',1,3) from dual;
+select concat('trapti','patel') from dual;
+select replace('trapti','t','k') from dual;
+select trim('t' from 'trapti') from dual;
+select date_format(now(),'%Y-%M-%d') from dual;

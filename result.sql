@@ -1,0 +1,8 @@
+CREATE TABLE foods (
+	`First Name` VARCHAR(11) NOT NULL, 
+	`Gender` VARCHAR(6) NOT NULL, 
+	`City` VARCHAR(12) NOT NULL, 
+	`Frequency` VARCHAR(7) NOT NULL, 
+	`Item` VARCHAR(9) NOT NULL, 
+	`Spend` DECIMAL(38, 2) NOT NULL
+);
